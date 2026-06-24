@@ -1,0 +1,40 @@
+.roomContainer { height: 100vh; display: flex; flex-direction: column; padding: 40px; box-sizing: border-box; }
+
+.roomHeader { display: flex; justify-content: space-between; border-bottom: var(--glass-border); padding-bottom: 20px; }
+
+.mainMonitor { display: grid; grid-template-columns: 1fr 1.5fr; gap: 40px; flex: 1; margin-top: 40px; }
+
+.servingCard { 
+  background: linear-gradient(180deg, #0f172a 0%, #050816 100%); 
+  border: 2px solid var(--neon-cyan); border-radius: 30px; padding: 40px; display: flex; flex-direction: column; 
+  align-items: center; justify-content: center; text-align: center;
+}
+
+.bigToken { font-size: 12rem; line-height: 1; font-weight: 900; color: white; text-shadow: 0 0 50px var(--neon-cyan); }
+
+.listContainer { background: var(--bg-card); border-radius: 30px; padding: 32px; border: var(--glass-border); overflow-y: auto; }
+
+.listItem { 
+  display: flex; justify-content: space-between; align-items: center; 
+  padding: 20px; border-bottom: var(--glass-border); font-size: 1.2rem;
+}
+
+.waitBadge { 
+  background: rgba(0, 229, 255, 0.1); color: var(--neon-cyan); 
+  padding: 8px 16px; border-radius: 20px; font-weight: bold; font-family: monospace;
+}
+
+/* Animations for real-time vibe */
+@keyframes slideIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+.listItem { animation: slideIn 0.5s ease-out forwards; }
+
+@media (max-width: 768px) {
+  .mainMonitor { grid-template-columns: 1fr; }
+  .bigToken { font-size: 6rem; }
+}
+
+/* Accessibility: Ensure high contrast for medical setting */
+.textMuted { color: #888; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 2px; }
+
+/* Edge Case: No queue styling */
+.emptyState { display: flex; height: 100%; justify-content: center; align-items: center; color: #444; }

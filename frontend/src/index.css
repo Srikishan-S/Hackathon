@@ -1,0 +1,18 @@
+:root {
+  --bg-deep: #050816;
+  --glass: rgba(8, 18, 37, 0.7);
+  --neon-cyan: #00E5FF;
+  --neon-purple: #B026FF;
+}
+
+body { background: var(--bg-deep); color: white; font-family: 'Inter', sans-serif; margin: 0; }
+
+.glass-card {
+  background: var(--glass);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 24px;
+}
+
+.neon-text { text-shadow: 0 0 10px var(--neon-cyan); color: var(--neon-cyan); }

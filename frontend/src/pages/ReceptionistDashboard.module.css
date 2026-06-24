@@ -1,0 +1,42 @@
+.dashboardWrapper { padding: 32px; display: flex; flex-direction: column; gap: 24px; }
+
+.headerSection { display: flex; justify-content: space-between; align-items: center; border-bottom: var(--glass-border); padding-bottom: 24px; }
+
+.statsGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+
+.mainLayout { display: grid; grid-template-columns: 350px 1fr; gap: 32px; }
+
+.controlCard { 
+  background: var(--bg-card); backdrop-filter: blur(15px); border: var(--glass-border); 
+  border-radius: 20px; padding: 32px; position: relative; overflow: hidden;
+}
+
+.tokenLarge { font-size: 6rem; font-weight: 900; color: var(--neon-cyan); margin: 20px 0; text-shadow: 0 0 20px rgba(0, 229, 255, 0.3); }
+
+.actionBtn {
+  width: 100%; padding: 18px; border-radius: 12px; border: none; font-weight: 700; cursor: pointer;
+  background: linear-gradient(90deg, var(--neon-cyan), var(--neon-purple));
+  transition: transform 0.2s, filter 0.2s;
+}
+.actionBtn:hover { transform: translateY(-2px); filter: brightness(1.2); }
+.actionBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.tableContainer { background: var(--bg-card); border-radius: 20px; padding: 24px; border: var(--glass-border); }
+
+/* Ensuring the table is readable */
+.dataRow { border-bottom: 1px solid rgba(255,255,255,0.05); transition: background 0.3s; }
+.dataRow:hover { background: rgba(255,255,255,0.02); }
+
+/* Responsive break points */
+@media (max-width: 1024px) {
+  .mainLayout { grid-template-columns: 1fr; }
+  .statsGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+/* Loading Spinner Overlay */
+.loadingOverlay { position: fixed; inset: 0; background: rgba(0,0,0,0.8); z-index: 100; display: flex; justify-content: center; align-items: center; }
+
+/* Status Badge Styles */
+.statusWaiting { color: var(--neon-cyan); font-weight: bold; }
+.statusActive { color: var(--neon-purple); animation: glowPulse 2s infinite; }
+.statusDone { color: var(--neon-green); text-decoration: line-through; }

@@ -1,0 +1,24 @@
+:root {
+  --bg-deep: #050816;
+  --bg-card: rgba(13, 20, 38, 0.7);
+  --neon-cyan: #00E5FF;
+  --neon-purple: #B026FF;
+  --neon-green: #00FF88;
+  --neon-red: #FF2B65;
+  --glass-border: 1px solid rgba(255, 255, 255, 0.1);
+  --font-main: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-deep);
+  color: white;
+  font-family: var(--font-main);
+  overflow-x: hidden;
+}
+
+@keyframes glowPulse {
+  0% { box-shadow: 0 0 5px rgba(0, 229, 255, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(0, 229, 255, 0.6); }
+  100% { box-shadow: 0 0 5px rgba(0, 229, 255, 0.2); }
+}

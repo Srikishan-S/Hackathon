@@ -1,0 +1,12 @@
+.card {
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--glass);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title { color: #888; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.1em; }
+.value { font-size: 2rem; font-weight: 800; font-family: monospace; }
